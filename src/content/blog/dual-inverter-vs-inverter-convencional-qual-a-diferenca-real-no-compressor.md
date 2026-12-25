@@ -2,7 +2,7 @@
 title: "Dual Inverter vs Inverter Convencional: Qual a Diferença Real no Compressor?"
 description: "Dual Inverter vs Inverter Convencional: Qual a Diferença Real no Compressor?"
 pubDate: "2026-12-25"
-heroImage: "/images/dual-inverter-vs-inverter-convencional-qual-a-diferenca-real-no-compressor.jpg"
+heroImage: "https://images.pexels.com/photos/13061307/pexels-photo-13061307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dual inverter compressor"
   - "condicionador de ar com motor dual inverter"

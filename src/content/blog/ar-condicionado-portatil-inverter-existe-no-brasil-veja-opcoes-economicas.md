@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Portátil Inverter Existe no Brasil? Veja Opções Econômicas"
 description: "Ar-Condicionado Portátil Inverter Existe no Brasil? Veja Opções Econômicas"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-portatil-inverter-existe-no-brasil-veja-opcoes-economicas.jpg"
+heroImage: "https://images.pexels.com/photos/4266920/pexels-photo-4266920.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "portatil"

@@ -2,7 +2,7 @@
 title: "Modo Eco vs Modo Sleep no Ar-Condicionado Inverter: Diferenças no Consumo"
 description: "Modo Eco vs Modo Sleep no Ar-Condicionado Inverter: Diferenças no Consumo"
 pubDate: "2026-12-25"
-heroImage: "/images/modo-eco-vs-modo-sleep-no-ar-condicionado-inverter-diferencas-no-consumo.jpg"
+heroImage: "https://images.pexels.com/photos/32744512/pexels-photo-32744512.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado inverter"
   - "modo eco"

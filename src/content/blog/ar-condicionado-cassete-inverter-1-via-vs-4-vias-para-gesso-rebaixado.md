@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Cassete Inverter 1 Via vs 4 Vias Para Gesso Rebaixado"
 description: "Ar-Condicionado Cassete Inverter 1 Via vs 4 Vias Para Gesso Rebaixado"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-cassete-inverter-1-via-vs-4-vias-para-gesso-rebaixado.jpg"
+heroImage: "https://images.pexels.com/photos/40808030/pexels-photo-40808030.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ar-Condicionado Cassete Inverter 1 Via"
   - "Ar-Condicionador Cassete Inverter 4 Vias"

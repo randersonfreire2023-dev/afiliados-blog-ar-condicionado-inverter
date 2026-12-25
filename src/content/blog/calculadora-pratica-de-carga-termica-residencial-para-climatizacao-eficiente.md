@@ -2,7 +2,7 @@
 title: "Calculadora Prática de Carga Térmica Residencial Para Climatização Eficiente"
 description: "Calculadora Prática de Carga Térmica Residencial Para Climatização Eficiente"
 pubDate: "2026-12-25"
-heroImage: "/images/calculadora-pratica-de-carga-termica-residencial-para-climatizacao-eficiente.jpg"
+heroImage: "https://images.pexels.com/photos/918302/pexels-photo-918302.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "calculadora"
   - "pratica"

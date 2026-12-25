@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Multi-Split Bi-Split 9000+9000 BTUs: Quando Compensa?"
 description: "Ar-Condicionado Multi-Split Bi-Split 9000+9000 BTUs: Quando Compensa?"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-multi-split-bi-split-90009000-btus-quando-compensa.jpg"
+heroImage: "https://images.pexels.com/photos/7587813/pexels-photo-7587813.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "multi-split"

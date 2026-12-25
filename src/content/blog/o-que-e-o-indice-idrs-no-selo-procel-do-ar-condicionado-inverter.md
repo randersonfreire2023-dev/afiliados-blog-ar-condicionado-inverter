@@ -2,7 +2,7 @@
 title: "O Que É o Índice IDRS no Selo Procel do Ar-Condicionado Inverter?"
 description: "O Que É o Índice IDRS no Selo Procel do Ar-Condicionado Inverter?"
 pubDate: "2026-12-25"
-heroImage: "/images/o-que-e-o-indice-idrs-no-selo-procel-do-ar-condicionado-inverter.jpg"
+heroImage: "https://images.pexels.com/photos/36011731/pexels-photo-36011731.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ar Condicionado Inverter"
   - "Eficiência Energética"

@@ -2,7 +2,7 @@
 title: "Qual a Temperatura Ideal do Ar-Condicionado Inverter Para Gastar Menos Luz?"
 description: "Qual a Temperatura Ideal do Ar-Condicionado Inverter Para Gastar Menos Luz?"
 pubDate: "2026-12-25"
-heroImage: "/images/qual-a-temperatura-ideal-do-ar-condicionado-inverter-para-gastar-menos-luz.jpg"
+heroImage: "https://images.pexels.com/photos/11701115/pexels-photo-11701115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "temperatura ideal"

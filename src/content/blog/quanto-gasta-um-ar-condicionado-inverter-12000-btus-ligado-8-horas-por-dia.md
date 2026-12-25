@@ -2,7 +2,7 @@
 title: "Quanto Gasta Um Ar-Condicionado Inverter 12000 BTUs Ligado 8 Horas por Dia?"
 description: "Quanto Gasta Um Ar-Condicionado Inverter 12000 BTUs Ligado 8 Horas por Dia?"
 pubDate: "2026-12-25"
-heroImage: "/images/quanto-gasta-um-ar-condicionado-inverter-12000-btus-ligado-8-horas-por-dia.jpg"
+heroImage: "https://images.pexels.com/photos/15327311/pexels-photo-15327311.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "12000 btus"

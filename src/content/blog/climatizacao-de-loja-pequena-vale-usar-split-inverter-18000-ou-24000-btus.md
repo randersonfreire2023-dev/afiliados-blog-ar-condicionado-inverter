@@ -2,7 +2,7 @@
 title: "Climatização de Loja Pequena: Vale Usar Split Inverter 18000 ou 24000 BTUs?"
 description: "Climatização de Loja Pequena: Vale Usar Split Inverter 18000 ou 24000 BTUs?"
 pubDate: "2026-12-25"
-heroImage: "/images/climatizacao-de-loja-pequena-vale-usar-split-inverter-18000-ou-24000-btus.jpg"
+heroImage: "https://images.pexels.com/photos/8606302/pexels-photo-8606302.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "climatizacao"
   - "loja"

@@ -2,7 +2,7 @@
 title: "Multi-Split Tri-Split Inverter Para Apartamento com Apenas Uma Varanda Técnica"
 description: "Descubra as vantagens e desvantagens dos multi-split tri-split inverter para apartamentos com uma única varanda técnica. Escolha o modelo ideal sem erros."
 pubDate: "2026-12-25"
-heroImage: "/images/multi-split-tri-split-inverter-para-apartamento-com-apenas-uma-varanda-tecnica.jpg"
+heroImage: "https://images.pexels.com/photos/11603424/pexels-photo-11603424.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "multi-split tri-split inverter"
   - "apartamentos com varanda técnica"

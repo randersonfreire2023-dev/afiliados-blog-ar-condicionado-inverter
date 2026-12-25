@@ -2,7 +2,7 @@
 title: "Como Dimensionar Ar-Condicionado Inverter Para Clínica e Consultório"
 description: "Como Dimensionar Ar-Condicionado Inverter Para Clínica e Consultório"
 pubDate: "2026-12-25"
-heroImage: "/images/como-dimensionar-ar-condicionado-inverter-para-clinica-e-consultorio.jpg"
+heroImage: "https://images.pexels.com/photos/6809642/pexels-photo-6809642.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado inverter"
   - "dimensionamento de equipamentos"

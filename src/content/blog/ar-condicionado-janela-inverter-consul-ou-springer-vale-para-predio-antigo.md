@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Janela Inverter Consul ou Springer: Vale Para Prédio Antigo?"
 description: "Ar-Condicionado Janela Inverter Consul ou Springer: Vale Para Prédio Antigo?"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-janela-inverter-consul-ou-springer-vale-para-predio-antigo.jpg"
+heroImage: "https://images.pexels.com/photos/38631168/pexels-photo-38631168.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado janela inverter"
   - "prédios antigos"

@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Piso Teto Inverter 36000 BTUs: Quando Usar?"
 description: "Ar-Condicionado Piso Teto Inverter 36000 BTUs: Quando Usar?"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-piso-teto-inverter-36000-btus-quando-usar.jpg"
+heroImage: "https://images.pexels.com/photos/18556927/pexels-photo-18556927.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado"
   - "piso teto inverter 36000 BTUs"

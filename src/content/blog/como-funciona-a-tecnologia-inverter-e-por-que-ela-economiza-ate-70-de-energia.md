@@ -2,7 +2,7 @@
 title: "Como Funciona a Tecnologia Inverter e Por Que Ela Economiza Até 70% de Energia"
 description: "Descubra como funciona a tecnologia Inverter e por que ela pode economizar até 70% de energia em seu aparelho. Entenda os benefícios reais dessa inovação antes de fazer sua próxima compra."
 pubDate: "2026-12-25"
-heroImage: "/images/como-funciona-a-tecnologia-inverter-e-por-que-ela-economiza-ate-70-de-energia.jpg"
+heroImage: "https://images.pexels.com/photos/6990575/pexels-photo-6990575.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "economia energética"
   - "tecnologia Inverter"

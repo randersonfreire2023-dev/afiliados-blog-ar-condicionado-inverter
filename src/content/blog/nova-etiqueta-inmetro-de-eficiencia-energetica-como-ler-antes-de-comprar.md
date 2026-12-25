@@ -2,7 +2,7 @@
 title: "Nova Etiqueta Inmetro de Eficiência Energética: Como Ler Antes de Comprar"
 description: "Nova Etiqueta Inmetro de Eficiência Energética: Como Ler Antes de Comprar"
 pubDate: "2026-12-25"
-heroImage: "/images/nova-etiqueta-inmetro-de-eficiencia-energetica-como-ler-antes-de-comprar.jpg"
+heroImage: "https://images.pexels.com/photos/38181070/pexels-photo-38181070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "etiqueta inmetro eficiência energética"
   - "escolher refrigerador eficiente"

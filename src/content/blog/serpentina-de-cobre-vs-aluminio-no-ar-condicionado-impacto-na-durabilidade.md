@@ -2,7 +2,7 @@
 title: "Serpentina de Cobre vs Alumínio no Ar-Condicionado: Impacto na Durabilidade"
 description: "Serpentina de Cobre vs Alumínio no Ar-Condicionado: Impacto na Durabilidade"
 pubDate: "2026-12-25"
-heroImage: "/images/serpentina-de-cobre-vs-aluminio-no-ar-condicionado-impacto-na-durabilidade.jpg"
+heroImage: "https://images.pexels.com/photos/28333021/pexels-photo-28333021.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "serpentina cobre"
   - "serpentinas alumínio"

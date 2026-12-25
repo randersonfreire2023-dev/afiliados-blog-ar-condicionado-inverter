@@ -2,7 +2,7 @@
 title: "Deixar o Ar-Condicionado Inverter Ligado o Dia Todo Economiza Mesmo?"
 description: "Deixar o Ar-Condicionado Inverter Ligado o Dia Todo Economiza Mesmo?"
 pubDate: "2026-12-25"
-heroImage: "/images/deixar-o-ar-condicionado-inverter-ligado-o-dia-todo-economiza-mesmo.jpg"
+heroImage: "https://images.pexels.com/photos/11316618/pexels-photo-11316618.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "economia energética"

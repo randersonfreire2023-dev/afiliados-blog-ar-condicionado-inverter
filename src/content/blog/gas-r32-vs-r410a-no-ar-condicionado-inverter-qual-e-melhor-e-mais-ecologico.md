@@ -2,7 +2,7 @@
 title: "Gás R32 vs R410A no Ar-Condicionado Inverter: Qual É Melhor e Mais Ecológico?"
 description: "Gás R32 vs R410A no Ar-Condicionado Inverter: Qual É Melhor e Mais Ecológico?"
 pubDate: "2026-12-25"
-heroImage: "/images/gas-r32-vs-r410a-no-ar-condicionado-inverter-qual-e-melhor-e-mais-ecologico.jpg"
+heroImage: "https://images.pexels.com/photos/1352380/pexels-photo-1352380.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "R32"
   - "R410A"
