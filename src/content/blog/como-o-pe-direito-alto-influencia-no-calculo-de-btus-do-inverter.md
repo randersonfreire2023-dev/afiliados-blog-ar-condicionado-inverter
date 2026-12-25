@@ -2,7 +2,7 @@
 title: "Como o Pé-Direito Alto Influencia no Cálculo de BTUs do Inverter"
 description: "Como o Pé-Direito Alto Influencia no Cálculo de BTUs do Inverter"
 pubDate: "2026-12-25"
-heroImage: "/images/como-o-pe-direito-alto-influencia-no-calculo-de-btus-do-inverter.jpg"
+heroImage: "https://images.pexels.com/photos/7111494/pexels-photo-7111494.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "btus calculos"

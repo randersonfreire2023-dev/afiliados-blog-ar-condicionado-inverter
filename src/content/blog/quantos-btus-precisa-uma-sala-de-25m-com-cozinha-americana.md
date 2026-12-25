@@ -2,7 +2,7 @@
 title: "Quantos BTUs Precisa Uma Sala de 25m² com Cozinha Americana?"
 description: "Quantos BTUs Precisa Uma Sala de 25m² com Cozinha Americana?"
 pubDate: "2026-12-25"
-heroImage: "/images/quantos-btus-precisa-uma-sala-de-25m-com-cozinha-americana.jpg"
+heroImage: "https://images.pexels.com/photos/11295824/pexels-photo-11295824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "btu"

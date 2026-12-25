@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Inverter 18000 BTUs Para Sala Integrada: Guia de Escolha"
 description: "Ar-Condicionado Inverter 18000 BTUs Para Sala Integrada: Guia de Escolha"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-inverter-18000-btus-para-sala-integrada-guia-de-escolha.jpg"
+heroImage: "https://images.pexels.com/photos/6316065/pexels-photo-6316065.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "sala integrada"

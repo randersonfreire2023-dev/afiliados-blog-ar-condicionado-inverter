@@ -2,7 +2,7 @@
 title: "Tabela Completa de BTUs por Metro Quadrado Considerando Pessoas e Eletrônicos"
 description: "Tabela Completa de BTUs por Metro Quadrado Considerando Pessoas e Eletrônicos"
 pubDate: "2026-12-25"
-heroImage: "/images/tabela-completa-de-btus-por-metro-quadrado-considerando-pessoas-e-eletronicos.jpg"
+heroImage: "https://images.pexels.com/photos/39579120/pexels-photo-39579120.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "condicionador de ar"
   - "btu"

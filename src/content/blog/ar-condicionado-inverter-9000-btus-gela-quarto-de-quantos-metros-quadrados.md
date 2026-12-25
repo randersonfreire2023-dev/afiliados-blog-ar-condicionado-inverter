@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Inverter 9000 BTUs Gela Quarto de Quantos Metros Quadrados?"
 description: "Ar-Condicionado Inverter 9000 BTUs Gela Quarto de Quantos Metros Quadrados?"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-inverter-9000-btus-gela-quarto-de-quantos-metros-quadrados.jpg"
+heroImage: "https://images.pexels.com/photos/16232886/pexels-photo-16232886.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter 9000 btus"
   - "resfriamento eficiente"

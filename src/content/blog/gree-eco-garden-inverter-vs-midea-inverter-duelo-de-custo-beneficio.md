@@ -2,7 +2,7 @@
 title: "Gree Eco Garden Inverter vs Midea Inverter: Duelo de Custo-Benefício"
 description: "Gree Eco Garden Inverter vs Midea Inverter: Duelo de Custo-Benefício"
 pubDate: "2026-12-25"
-heroImage: "/images/gree-eco-garden-inverter-vs-midea-inverter-duelo-de-custo-beneficio.jpg"
+heroImage: "https://images.pexels.com/photos/37437676/pexels-photo-37437676.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "gree"
   - "garden"

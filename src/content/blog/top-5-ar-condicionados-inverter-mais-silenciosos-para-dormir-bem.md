@@ -2,7 +2,7 @@
 title: "Top 5 Ar-Condicionados Inverter Mais Silenciosos para Dormir Bem"
 description: "Top 5 Ar-Condicionados Inverter Mais Silenciosos para Dormir Bem"
 pubDate: "2026-12-25"
-heroImage: "/images/top-5-ar-condicionados-inverter-mais-silenciosos-para-dormir-bem.jpg"
+heroImage: "https://images.pexels.com/photos/27638171/pexels-photo-27638171.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "silencioso"

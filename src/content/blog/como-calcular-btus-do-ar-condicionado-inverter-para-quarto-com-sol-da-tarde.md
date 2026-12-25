@@ -2,7 +2,7 @@
 title: "Como Calcular BTUs do Ar-Condicionado Inverter Para Quarto com Sol da Tarde"
 description: "Como Calcular BTUs do Ar-Condicionado Inverter Para Quarto com Sol da Tarde"
 pubDate: "2026-12-25"
-heroImage: "/images/como-calcular-btus-do-ar-condicionado-inverter-para-quarto-com-sol-da-tarde.jpg"
+heroImage: "https://images.pexels.com/photos/28586180/pexels-photo-28586180.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "btu ar condicionado"

@@ -2,7 +2,7 @@
 title: "Climatização de Home Office Pequeno: Melhor Aparelho Inverter de 9000 BTUs"
 description: "Climatização de Home Office Pequeno: Melhor Aparelho Inverter de 9000 BTUs"
 pubDate: "2026-12-25"
-heroImage: "/images/climatizacao-de-home-office-pequeno-melhor-aparelho-inverter-de-9000-btus.jpg"
+heroImage: "https://images.pexels.com/photos/41666476/pexels-photo-41666476.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "9000 btus"

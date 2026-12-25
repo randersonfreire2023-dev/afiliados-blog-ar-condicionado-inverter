@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Para Quarto Infantil: Capacidade Ideal e Recursos de Conforto"
 description: "Ar-Condicionado Para Quarto Infantil: Capacidade Ideal e Recursos de Conforto"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-para-quarto-infantil-capacidade-ideal-e-recursos-de-conforto.jpg"
+heroImage: "https://images.pexels.com/photos/41111146/pexels-photo-41111146.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado"
   - "quarto-infantil"

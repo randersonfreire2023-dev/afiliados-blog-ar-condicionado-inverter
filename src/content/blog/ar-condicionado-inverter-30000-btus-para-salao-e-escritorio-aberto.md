@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Inverter 30000 BTUs Para Salão e Escritório Aberto"
 description: "Ar-Condicionado Inverter 30000 BTUs Para Salão e Escritório Aberto"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-inverter-30000-btus-para-salao-e-escritorio-aberto.jpg"
+heroImage: "https://images.pexels.com/photos/16985183/pexels-photo-16985183.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "ar condicionado 30.000 btus"

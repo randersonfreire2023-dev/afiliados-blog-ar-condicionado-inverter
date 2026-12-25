@@ -2,7 +2,7 @@
 title: "Quando Escolher Ar-Condicionado Inverter 12000 BTUs em Vez de 9000 BTUs"
 description: "Quando Escolher Ar-Condicionado Inverter 12000 BTUs em Vez de 9000 BTUs"
 pubDate: "2026-12-25"
-heroImage: "/images/quando-escolher-ar-condicionado-inverter-12000-btus-em-vez-de-9000-btus.jpg"
+heroImage: "https://images.pexels.com/photos/11603424/pexels-photo-11603424.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "btus"

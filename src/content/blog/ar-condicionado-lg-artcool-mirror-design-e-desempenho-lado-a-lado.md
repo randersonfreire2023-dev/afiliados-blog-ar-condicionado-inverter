@@ -2,7 +2,7 @@
 title: "Ar-Condicionado LG Artcool Mirror: Design e Desempenho Lado a Lado"
 description: "Ar-Condicionado LG Artcool Mirror: Design e Desempenho Lado a Lado"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-lg-artcool-mirror-design-e-desempenho-lado-a-lado.jpg"
+heroImage: "https://images.pexels.com/photos/33731811/pexels-photo-33731811.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado lg artcool mirror"
   - "tecnologia inverter digital"

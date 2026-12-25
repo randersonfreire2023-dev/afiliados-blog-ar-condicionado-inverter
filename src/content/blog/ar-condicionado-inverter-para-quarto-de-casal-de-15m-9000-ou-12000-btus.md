@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Inverter Para Quarto de Casal de 15m²: 9000 ou 12000 BTUs?"
 description: "Ar-Condicionado Inverter Para Quarto de Casal de 15m²: 9000 ou 12000 BTUs?"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-inverter-para-quarto-de-casal-de-15m-9000-ou-12000-btus.jpg"
+heroImage: "https://images.pexels.com/photos/10280972/pexels-photo-10280972.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "condicionado"
   - "inverter"

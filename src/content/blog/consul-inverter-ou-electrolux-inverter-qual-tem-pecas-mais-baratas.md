@@ -2,7 +2,7 @@
 title: "Consul Inverter ou Electrolux Inverter: Qual Tem Peças Mais Baratas?"
 description: "Consul Inverter ou Electrolux Inverter: Qual Tem Peças Mais Baratas?"
 pubDate: "2026-12-25"
-heroImage: "/images/consul-inverter-ou-electrolux-inverter-qual-tem-pecas-mais-baratas.jpg"
+heroImage: "https://images.pexels.com/photos/34054470/pexels-photo-34054470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ar Condicionado Inverter"
   - "Peças Baratas"

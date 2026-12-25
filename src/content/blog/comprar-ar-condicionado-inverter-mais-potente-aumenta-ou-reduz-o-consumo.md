@@ -2,7 +2,7 @@
 title: "Comprar Ar-Condicionado Inverter Mais Potente Aumenta ou Reduz o Consumo?"
 description: "Comprar Ar-Condicionado Inverter Mais Potente Aumenta ou Reduz o Consumo?"
 pubDate: "2026-12-25"
-heroImage: "/images/comprar-ar-condicionado-inverter-mais-potente-aumenta-ou-reduz-o-consumo.jpg"
+heroImage: "https://images.pexels.com/photos/4138948/pexels-photo-4138948.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "eficiência energética"

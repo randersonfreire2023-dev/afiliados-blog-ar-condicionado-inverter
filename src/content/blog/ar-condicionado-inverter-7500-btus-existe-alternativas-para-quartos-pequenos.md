@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Inverter 7500 BTUs Existe? Alternativas Para Quartos Pequenos"
 description: "Ar-Condicionado Inverter 7500 BTUs Existe? Alternativas Para Quartos Pequenos"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-inverter-7500-btus-existe-alternativas-para-quartos-pequenos.jpg"
+heroImage: "https://images.pexels.com/photos/9508359/pexels-photo-9508359.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado inverter"
   - "7500 btus"

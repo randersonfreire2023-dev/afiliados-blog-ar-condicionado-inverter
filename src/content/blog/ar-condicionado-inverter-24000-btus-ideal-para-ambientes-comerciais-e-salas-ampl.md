@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Inverter 24000 BTUs: Ideal Para Ambientes Comerciais e Salas Amplas"
 description: "Ar-Condicionado Inverter 24000 BTUs: Ideal Para Ambientes Comerciais e Salas Amplas"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-inverter-24000-btus-ideal-para-ambientes-comerciais-e-salas-ampl.jpg"
+heroImage: "https://images.pexels.com/photos/13293978/pexels-photo-13293978.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter 24000 btus"
   - "aparelho refrigerante potente"

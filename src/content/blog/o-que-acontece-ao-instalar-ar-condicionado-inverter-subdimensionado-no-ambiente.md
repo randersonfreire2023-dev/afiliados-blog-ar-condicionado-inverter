@@ -2,7 +2,7 @@
 title: "O Que Acontece ao Instalar Ar-Condicionado Inverter Subdimensionado no Ambiente?"
 description: "O Que Acontece ao Instalar Ar-Condicionado Inverter Subdimensionado no Ambiente?"
 pubDate: "2026-12-25"
-heroImage: "/images/o-que-acontece-ao-instalar-ar-condicionado-inverter-subdimensionado-no-ambiente.jpg"
+heroImage: "https://images.pexels.com/photos/6782365/pexels-photo-6782365.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "air conditioning"
   - "split system"

@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Inverter Barato e Bom: 6 Modelos Confiáveis Até 2500 Reais"
 description: "Ar-Condicionado Inverter Barato e Bom: 6 Modelos Confiáveis Até 2500 Reais"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-inverter-barato-e-bom-6-modelos-confiaveis-ate-2500-reais.jpg"
+heroImage: "https://images.pexels.com/photos/4266920/pexels-photo-4266920.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "condicionado"
   - "inverter"
