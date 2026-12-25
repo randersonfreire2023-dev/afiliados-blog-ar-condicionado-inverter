@@ -2,7 +2,7 @@
 title: "Daikin EcoSwing Smart Gold vs Fujitsu Airstage: Qual Dura Mais?"
 description: "Daikin EcoSwing Smart Gold vs Fujitsu Airstage: Qual Dura Mais?"
 pubDate: "2026-12-25"
-heroImage: "/images/daikin-ecoswing-smart-gold-vs-fujitsu-airstage-qual-dura-mais.jpg"
+heroImage: "https://images.pexels.com/photos/7214171/pexels-photo-7214171.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "eficiência energética"

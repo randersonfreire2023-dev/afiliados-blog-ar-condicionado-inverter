@@ -2,7 +2,7 @@
 title: "Samsung Digital Inverter Ultra: O Que Muda em Relação ao WindFree?"
 description: "Samsung Digital Inverter Ultra: O Que Muda em Relação ao WindFree?"
 pubDate: "2026-12-25"
-heroImage: "/images/samsung-digital-inverter-ultra-o-que-muda-em-relacao-ao-windfree.jpg"
+heroImage: "https://images.pexels.com/photos/34730041/pexels-photo-34730041.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado samsung digital inverter ultra"
   - "windfree comparativo"

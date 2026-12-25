@@ -2,7 +2,7 @@
 title: "LG Dual Inverter Compact vs Voice AI: Principais Diferenças Técnicas"
 description: "LG Dual Inverter Compact vs Voice AI: Principais Diferenças Técnicas"
 pubDate: "2026-12-25"
-heroImage: "/images/lg-dual-inverter-compact-vs-voice-ai-principais-diferencas-tecnicas.jpg"
+heroImage: "https://images.pexels.com/photos/6588597/pexels-photo-6588597.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "refrigeradores lg"
   - "dual inverter compact"

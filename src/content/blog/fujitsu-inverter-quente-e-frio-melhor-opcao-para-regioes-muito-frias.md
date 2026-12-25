@@ -2,7 +2,7 @@
 title: "Fujitsu Inverter Quente e Frio: Melhor Opção para Regiões Muito Frias?"
 description: "Fujitsu Inverter Quente e Frio: Melhor Opção para Regiões Muito Frias?"
 pubDate: "2026-12-25"
-heroImage: "/images/fujitsu-inverter-quente-e-frio-melhor-opcao-para-regioes-muito-frias.jpg"
+heroImage: "https://images.pexels.com/photos/22609050/pexels-photo-22609050.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fujitsu"
   - "inverter"

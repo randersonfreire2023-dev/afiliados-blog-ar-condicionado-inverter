@@ -2,7 +2,7 @@
 title: "Samsung WindFree Connect Sem Vento: Vale o Investimento em 2026?"
 description: "Samsung WindFree Connect Sem Vento: Vale o Investimento em 2026?"
 pubDate: "2026-12-25"
-heroImage: "/images/samsung-windfree-connect-sem-vento-vale-o-investimento-em-2026.jpg"
+heroImage: "https://images.pexels.com/photos/35689657/pexels-photo-35689657.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado samsung windfree connect"
   - "eficiência energética"

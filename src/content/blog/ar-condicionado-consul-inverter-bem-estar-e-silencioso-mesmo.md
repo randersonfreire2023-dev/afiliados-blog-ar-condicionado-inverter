@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Consul Inverter Bem Estar: É Silencioso Mesmo?"
 description: "Ar-Condicionado Consul Inverter Bem Estar: É Silencioso Mesmo?"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-consul-inverter-bem-estar-e-silencioso-mesmo.jpg"
+heroImage: "https://images.pexels.com/photos/8003524/pexels-photo-8003524.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado consil inverter bem estar"
   - "silencioso"

@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Gree G-Top Auto Inverter: Prós, Contras e Consumo Real"
 description: "Ar-Condicionado Gree G-Top Auto Inverter: Prós, Contras e Consumo Real"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-gree-g-top-auto-inverter-pros-contras-e-consumo-real.jpg"
+heroImage: "https://images.pexels.com/photos/7535057/pexels-photo-7535057.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado gree"
   - "g-top auto inverter"

@@ -2,7 +2,7 @@
 title: "Carrier XPower Inverter: Ainda É Referência em Durabilidade?"
 description: "Carrier XPower Inverter: Ainda É Referência em Durabilidade?"
 pubDate: "2026-12-25"
-heroImage: "/images/carrier-xpower-inverter-ainda-e-referencia-em-durabilidade.jpg"
+heroImage: "https://images.pexels.com/photos/1352380/pexels-photo-1352380.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "condicionador de ar"
   - "carrier xpower inverter"

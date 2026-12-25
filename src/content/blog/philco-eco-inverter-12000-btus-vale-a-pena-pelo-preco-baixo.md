@@ -2,7 +2,7 @@
 title: "Philco Eco Inverter 12000 BTUs Vale a Pena Pelo Preço Baixo?"
 description: "Descubra se o condicionador Philco Eco Inverter 12000 BTUs é realmente uma boa escolha para quem busca economia e eficiência no ar-condicionado."
 pubDate: "2026-12-25"
-heroImage: "/images/philco-eco-inverter-12000-btus-vale-a-pena-pelo-preco-baixo.jpg"
+heroImage: "https://images.pexels.com/photos/15327311/pexels-photo-15327311.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado"
   - "philco eco inverter"

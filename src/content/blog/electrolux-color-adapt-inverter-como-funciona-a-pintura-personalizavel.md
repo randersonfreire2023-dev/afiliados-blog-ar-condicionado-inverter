@@ -2,7 +2,7 @@
 title: "Electrolux Color Adapt Inverter: Como Funciona a Pintura Personalizável"
 description: "Saiba tudo sobre o Electrolux Color Adapt Inverter e como seu sistema de pintura personalizável pode transformar sua cozinha."
 pubDate: "2026-12-25"
-heroImage: "/images/electrolux-color-adapt-inverter-como-funciona-a-pintura-personalizavel.jpg"
+heroImage: "https://images.pexels.com/photos/29901362/pexels-photo-29901362.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "eletrônicos"
   - "decoração de interiores"

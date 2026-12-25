@@ -2,7 +2,7 @@
 title: "Ar-Condicionado LG Dual Inverter Voice 12000 BTUs É Bom? Análise Completa"
 description: "Ar-Condicionado LG Dual Inverter Voice 12000 BTUs É Bom? Análise Completa"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-lg-dual-inverter-voice-12000-btus-e-bom-analise-completa.jpg"
+heroImage: "https://images.pexels.com/photos/18526033/pexels-photo-18526033.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "condicionado"
   - "dual"

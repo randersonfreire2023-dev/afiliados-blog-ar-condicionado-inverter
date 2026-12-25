@@ -2,7 +2,7 @@
 title: "Quais Modelos de Ar-Condicionado Inverter Têm Menor Índice de Defeitos?"
 description: "Quais Modelos de Ar-Condicionado Inverter Têm Menor Índice de Defeitos?"
 pubDate: "2026-12-25"
-heroImage: "/images/quais-modelos-de-ar-condicionado-inverter-tem-menor-indice-de-defeitos.jpg"
+heroImage: "https://images.pexels.com/photos/10329713/pexels-photo-10329713.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado-inverter-menor-índice-defeitos"
   - "escolha-ar-condicionado"

@@ -2,7 +2,7 @@
 title: "Midea Xtreme Save Connect Inverter 9000 BTUs: Avaliação de Desempenho"
 description: "Midea Xtreme Save Connect Inverter 9000 BTUs: Avaliação de Desempenho"
 pubDate: "2026-12-25"
-heroImage: "/images/midea-xtreme-save-connect-inverter-9000-btus-avaliacao-de-desempenho.jpg"
+heroImage: "https://images.pexels.com/photos/27638193/pexels-photo-27638193.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado midea"
   - "xtreme save connect 9000 btus"

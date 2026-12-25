@@ -2,7 +2,7 @@
 title: "Springer Midea AirVolution Inverter: Diferenças para a Linha Xtreme Save"
 description: "Springer Midea AirVolution Inverter: Diferenças para a Linha Xtreme Save"
 pubDate: "2026-12-25"
-heroImage: "/images/springer-midea-airvolution-inverter-diferencas-para-a-linha-xtreme-save.jpg"
+heroImage: "https://images.pexels.com/photos/17694858/pexels-photo-17694858.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "condicionador de ar"
   - "springer midea airvolution inverter"

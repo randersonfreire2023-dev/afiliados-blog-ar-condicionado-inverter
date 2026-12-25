@@ -2,7 +2,7 @@
 title: "Daikin Split Inverter R-32: Por Que Técnicos Recomendam Tanto Esta Marca?"
 description: "Daikin Split Inverter R-32: Por Que Técnicos Recomendam Tanto Esta Marca?"
 pubDate: "2026-12-25"
-heroImage: "/images/daikin-split-inverter-r-32-por-que-tecnicos-recomendam-tanto-esta-marca.jpg"
+heroImage: "https://images.pexels.com/photos/6782365/pexels-photo-6782365.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "daikin split inverter r-32"

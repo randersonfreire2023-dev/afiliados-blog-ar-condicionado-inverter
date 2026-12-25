@@ -2,7 +2,7 @@
 title: "Hisense Inverter Smart Wi-Fi: A Marca Chinesa Entrega Boa Qualidade?"
 description: "Hisense Inverter Smart Wi-Fi: A Marca Chinesa Entrega Boa Qualidade?"
 pubDate: "2026-12-25"
-heroImage: "/images/hisense-inverter-smart-wi-fi-a-marca-chinesa-entrega-boa-qualidade.jpg"
+heroImage: "https://images.pexels.com/photos/5813747/pexels-photo-5813747.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter hisense"
   - "economia de energia"

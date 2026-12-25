@@ -2,7 +2,7 @@
 title: "Agratto Neo Inverter Top: Vale Comprar para Quarto Pequeno?"
 description: "Descubra se o condicionador Agratto Neo Inverter Top é realmente uma boa opção para quartos pequenos. Veja vantagens e desvantagens em nosso guia detalhado."
 pubDate: "2026-12-25"
-heroImage: "/images/agratto-neo-inverter-top-vale-comprar-para-quarto-pequeno.jpg"
+heroImage: "https://images.pexels.com/photos/27638193/pexels-photo-27638193.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "agratto neo inverter top"

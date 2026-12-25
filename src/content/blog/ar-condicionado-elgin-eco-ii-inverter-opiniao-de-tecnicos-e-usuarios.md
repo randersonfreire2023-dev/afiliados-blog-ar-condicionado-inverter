@@ -2,7 +2,7 @@
 title: "Ar-Condicionado Elgin Eco II Inverter: Opinião de Técnicos e Usuários"
 description: "Ar-Condicionado Elgin Eco II Inverter: Opinião de Técnicos e Usuários"
 pubDate: "2026-12-25"
-heroImage: "/images/ar-condicionado-elgin-eco-ii-inverter-opiniao-de-tecnicos-e-usuarios.jpg"
+heroImage: "https://images.pexels.com/photos/34081621/pexels-photo-34081621.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "elgin eco ii inverter"

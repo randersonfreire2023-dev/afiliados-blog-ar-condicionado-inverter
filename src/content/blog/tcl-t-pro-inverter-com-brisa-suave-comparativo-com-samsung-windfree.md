@@ -2,7 +2,7 @@
 title: "TCL T-Pro Inverter com Brisa Suave: Comparativo com Samsung WindFree"
 description: "TCL T-Pro Inverter com Brisa Suave: Comparativo com Samsung WindFree"
 pubDate: "2026-12-25"
-heroImage: "/images/tcl-t-pro-inverter-com-brisa-suave-comparativo-com-samsung-windfree.jpg"
+heroImage: "https://images.pexels.com/photos/37722074/pexels-photo-37722074.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "tcl t-pro inverter"
