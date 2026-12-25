@@ -2,7 +2,7 @@
 title: "Os 10 Melhores Modelos de Ar-Condicionado Inverter e Climatização com Ótimo Custo-Benefício"
 description: "Os 10 Melhores Modelos de Ar-Condicionado Inverter e Climatização com Ótimo Custo-Benefício"
 pubDate: "2026-12-25"
-heroImage: "/images/os-10-melhores-modelos-de-ar-condicionado-inverter-e-climatizacao-com-otimo-cust.jpg"
+heroImage: "https://images.pexels.com/photos/41466038/pexels-photo-41466038.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "custo benefício"

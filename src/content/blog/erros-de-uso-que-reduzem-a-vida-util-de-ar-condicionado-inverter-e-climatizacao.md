@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Ar-Condicionado Inverter e Climatização"
 description: "Erros de Uso que Reduzem a Vida Útil de Ar-Condicionado Inverter e Climatização"
 pubDate: "2026-12-25"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-ar-condicionado-inverter-e-climatizacao.jpg"
+heroImage: "https://images.pexels.com/photos/33094409/pexels-photo-33094409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "climatização"

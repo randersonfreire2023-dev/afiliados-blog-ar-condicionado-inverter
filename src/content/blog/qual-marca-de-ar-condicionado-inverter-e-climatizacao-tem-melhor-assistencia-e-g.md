@@ -2,7 +2,7 @@
 title: "Qual Marca de Ar-Condicionado Inverter e Climatização Tem Melhor Assistência e Garantia?"
 description: "Descubra quais marcas de ar-condicionado inverter oferecem os melhores serviços de assistência técnica e garantia. Confira nossa análise detalhada para tomar a melhor decisão."
 pubDate: "2026-12-25"
-heroImage: "/images/qual-marca-de-ar-condicionado-inverter-e-climatizacao-tem-melhor-assistencia-e-g.jpg"
+heroImage: "https://images.pexels.com/photos/29922297/pexels-photo-29922297.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "assistência técnica"

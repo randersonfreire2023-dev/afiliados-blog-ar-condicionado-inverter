@@ -2,7 +2,7 @@
 title: "Alternativas a Ar-Condicionado Inverter e Climatização: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Ar-Condicionado Inverter e Climatização: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-25"
-heroImage: "/images/alternativas-a-ar-condicionado-inverter-e-climatizacao-opcoes-economicas-que-sur.jpg"
+heroImage: "https://images.pexels.com/photos/34554960/pexels-photo-34554960.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "alternativas"
   - "condicionado"

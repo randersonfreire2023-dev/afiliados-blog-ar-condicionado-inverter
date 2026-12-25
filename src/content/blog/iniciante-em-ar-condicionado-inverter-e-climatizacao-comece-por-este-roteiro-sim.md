@@ -2,7 +2,7 @@
 title: "Iniciante em Ar-Condicionado Inverter e Climatização? Comece por Este Roteiro Simples"
 description: "Iniciante em Ar-Condicionado Inverter e Climatização? Comece por Este Roteiro Simples"
 pubDate: "2026-12-25"
-heroImage: "/images/iniciante-em-ar-condicionado-inverter-e-climatizacao-comece-por-este-roteiro-sim.jpg"
+heroImage: "https://images.pexels.com/photos/16122888/pexels-photo-16122888.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "climatização eficiente"

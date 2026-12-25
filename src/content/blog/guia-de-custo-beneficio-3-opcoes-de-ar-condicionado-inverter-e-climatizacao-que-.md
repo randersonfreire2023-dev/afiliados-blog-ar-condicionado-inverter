@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 3 Opções de Ar-Condicionado Inverter e Climatização Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 3 Opções de Ar-Condicionado Inverter e Climatização Que Valem Cada Centavo"
 pubDate: "2026-12-25"
-heroImage: "/images/guia-de-custo-beneficio-3-opcoes-de-ar-condicionado-inverter-e-climatizacao-que-.jpg"
+heroImage: "https://images.pexels.com/photos/36011731/pexels-photo-36011731.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "climatização"

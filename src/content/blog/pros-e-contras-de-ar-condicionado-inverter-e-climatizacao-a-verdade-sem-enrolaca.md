@@ -2,7 +2,7 @@
 title: "Prós e Contras de Ar-Condicionado Inverter e Climatização: A Verdade Sem Enrolação"
 description: "Prós e Contras de Ar-Condicionado Inverter e Climatização: A Verdade Sem Enrolação"
 pubDate: "2026-12-25"
-heroImage: "/images/pros-e-contras-de-ar-condicionado-inverter-e-climatizacao-a-verdade-sem-enrolaca.jpg"
+heroImage: "https://images.pexels.com/photos/13061307/pexels-photo-13061307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "climatização"
   - "energia eficiente"

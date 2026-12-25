@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Ar-Condicionado Inverter e Climatização Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Ar-Condicionado Inverter e Climatização Nos Últimos Meses [2026]"
 pubDate: "2026-12-25"
-heroImage: "/images/tudo-que-mudou-em-ar-condicionado-inverter-e-climatizacao-nos-ultimos-meses-2026.jpg"
+heroImage: "https://images.pexels.com/photos/33094409/pexels-photo-33094409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado inverter"
   - "climatização 2026"

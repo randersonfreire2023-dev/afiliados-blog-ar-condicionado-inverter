@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Ar-Condicionado Inverter e Climatização Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Ar-Condicionado Inverter e Climatização Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-25"
-heroImage: "/images/pequenos-detalhes-em-ar-condicionado-inverter-e-climatizacao-que-fazem-toda-a-di.jpg"
+heroImage: "https://images.pexels.com/photos/27638171/pexels-photo-27638171.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "eficiência energética"

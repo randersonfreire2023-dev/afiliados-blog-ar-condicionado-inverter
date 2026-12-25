@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Ar-Condicionado Inverter e Climatização"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Ar-Condicionado Inverter e Climatização"
 pubDate: "2026-12-25"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-ar-condicionado-inverter-e-climatizacao.jpg"
+heroImage: "https://images.pexels.com/photos/38789020/pexels-photo-38789020.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "economia energia elétrica"

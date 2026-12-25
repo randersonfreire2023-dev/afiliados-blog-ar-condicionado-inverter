@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Ar-Condicionado Inverter e Climatização Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Ar-Condicionado Inverter e Climatização Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-25"
-heroImage: "/images/como-economizar-na-compra-de-ar-condicionado-inverter-e-climatizacao-sem-abrir-m.jpg"
+heroImage: "https://images.pexels.com/photos/36011731/pexels-photo-36011731.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "economia energética"
   - "comparativo entre marcas"

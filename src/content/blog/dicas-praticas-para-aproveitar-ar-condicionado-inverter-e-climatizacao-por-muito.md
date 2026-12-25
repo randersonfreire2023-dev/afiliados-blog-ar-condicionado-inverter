@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Ar-Condicionado Inverter e Climatização por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Ar-Condicionado Inverter e Climatização por Muito Mais Tempo"
 pubDate: "2026-12-25"
-heroImage: "/images/dicas-praticas-para-aproveitar-ar-condicionado-inverter-e-climatizacao-por-muito.jpg"
+heroImage: "https://images.pexels.com/photos/11603424/pexels-photo-11603424.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "economia energia elétrica"

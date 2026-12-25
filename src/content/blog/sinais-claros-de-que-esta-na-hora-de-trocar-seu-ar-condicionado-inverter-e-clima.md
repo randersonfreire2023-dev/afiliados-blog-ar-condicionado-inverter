@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Ar-Condicionado Inverter e Climatização"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Ar-Condicionado Inverter e Climatização"
 pubDate: "2026-12-25"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-ar-condicionado-inverter-e-clima.jpg"
+heroImage: "https://images.pexels.com/photos/36011731/pexels-photo-36011731.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado inverter"
   - "trocar aparelho"

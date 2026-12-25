@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Ar-Condicionado Inverter e Climatização Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Ar-Condicionado Inverter e Climatização Entrega Mais pelo Preço?"
 pubDate: "2026-12-25"
-heroImage: "/images/comparativo-real-qual-ar-condicionado-inverter-e-climatizacao-entrega-mais-pelo-.jpg"
+heroImage: "https://images.pexels.com/photos/41449957/pexels-photo-41449957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "economia energia"

@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Ar-Condicionado Inverter e Climatização para Quem Tem Pressa"
 description: "Manual Descomplicado de Ar-Condicionado Inverter e Climatização para Quem Tem Pressa"
 pubDate: "2026-12-25"
-heroImage: "/images/manual-descomplicado-de-ar-condicionado-inverter-e-climatizacao-para-quem-tem-pr.jpg"
+heroImage: "https://images.pexels.com/photos/31528464/pexels-photo-31528464.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado"
   - "economia energia"

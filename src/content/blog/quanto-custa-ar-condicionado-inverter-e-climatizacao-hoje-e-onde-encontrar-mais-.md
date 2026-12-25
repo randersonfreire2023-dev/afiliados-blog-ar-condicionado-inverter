@@ -2,7 +2,7 @@
 title: "Quanto Custa Ar-Condicionado Inverter e Climatização Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Ar-Condicionado Inverter e Climatização Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-25"
-heroImage: "/images/quanto-custa-ar-condicionado-inverter-e-climatizacao-hoje-e-onde-encontrar-mais-.jpg"
+heroImage: "https://images.pexels.com/photos/33001970/pexels-photo-33001970.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "quanto"
   - "custa"

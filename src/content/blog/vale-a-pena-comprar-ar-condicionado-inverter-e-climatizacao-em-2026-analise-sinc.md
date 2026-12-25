@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Ar-Condicionado Inverter e Climatização em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Ar-Condicionado Inverter e Climatização em 2026? Análise Sincera"
 pubDate: "2026-12-25"
-heroImage: "/images/vale-a-pena-comprar-ar-condicionado-inverter-e-climatizacao-em-2026-analise-sinc.jpg"
+heroImage: "https://images.pexels.com/photos/38805933/pexels-photo-38805933.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ar-Condicionador Inverter"
   - "Economia Energética"

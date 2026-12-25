@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 7 Destaques em Ar-Condicionado Inverter e Climatização"
 description: "Ranking Atualizado: Top 7 Destaques em Ar-Condicionado Inverter e Climatização"
 pubDate: "2026-12-25"
-heroImage: "/images/ranking-atualizado-top-7-destaques-em-ar-condicionado-inverter-e-climatizacao.jpg"
+heroImage: "https://images.pexels.com/photos/36202186/pexels-photo-36202186.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar condicionado inverter"
   - "economia de energia"

@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Ar-Condicionado Inverter e Climatização? Descubra se Serve para Você"
 description: "Para Quem É Indicado Ar-Condicionado Inverter e Climatização? Descubra se Serve para Você"
 pubDate: "2026-12-25"
-heroImage: "/images/para-quem-e-indicado-ar-condicionado-inverter-e-climatizacao-descubra-se-serve-p.jpg"
+heroImage: "https://images.pexels.com/photos/1352380/pexels-photo-1352380.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ar-condicionado inverter"
   - "economia de energia"
