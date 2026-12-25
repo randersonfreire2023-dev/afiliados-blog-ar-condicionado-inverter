@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "name": "Tecnologia e Funcionamento Inverter",
+      "slug": "tecnologia-e-funcionamento-inverter",
+      "description": "Entenda a fundo como funciona a tecnologia Inverter, suas diferenças para os modelos tradicionais e o impacto real no consumo de energia.",
+      "subcategories": [
+        {
+          "name": "Economia e Eficiência Energética",
+          "slug": "economia-e-eficiencia-energetica",
+          "description": "Análises detalhadas sobre gasto de energia, selo Procel e o retorno financeiro do investimento em aparelhos Inverter.",
+          "articles": [
+            {
+              "title": "Ar-Condicionado Inverter e Climatização: Guia Definitivo de Compra e Economia para 2026",
+              "slug": "guia-completo"
+            }
+          ]
+        },
+        {
+          "name": "Mecânica e Diferenças Técnicas",
+          "slug": "mecanica-e-diferencas-tecnicas",
+          "description": "Diferenças entre compressores tradicionais e Inverter, funcionamento do gás refrigerante e durabilidade dos equipamentos.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Guia de Compra e Dimensionamento",
+      "slug": "guia-de-compra-e-dimensionamento",
+      "description": "Aprenda a escolher o ar-condicionado ideal para o seu espaço calculando corretamente os BTUs necessários e comparando marcas.",
+      "subcategories": [
+        {
+          "name": "Cálculo de BTUs por Ambiente",
+          "slug": "calculo-de-btus-por-ambiente",
+          "description": "Como calcular a potência ideal (BTUs) considerando incidência solar, quantidade de pessoas e metragens.",
+          "articles": []
+        },
+        {
+          "name": "Comparativo de Marcas e Modelos",
+          "slug": "comparativo-de-marcas-e-modelos",
+          "description": "Análises imparciais e comparativos entre as principais marcas e linhas de ar-condicionado Inverter do mercado.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Instalação e Manutenção",
+      "slug": "instalacao-e-manutencao",
+      "description": "Boas práticas de instalação, cuidados essenciais com a manutenção preventiva e corretiva para garantir a vida útil do seu aparelho.",
+      "subcategories": [
+        {
+          "name": "Instalação Correta e Garantia",
+          "slug": "instalacao-correta-e-garantia",
+          "description": "Requisitos técnicos para uma instalação segura, tubulação de cobre e como não perder a garantia de fábrica.",
+          "articles": []
+        },
+        {
+          "name": "Limpeza e Manutenção Preventiva",
+          "slug": "limpeza-e-manutencao-preventiva",
+          "description": "Dicas de higienização de filtros, limpeza profunda e como evitar proliferação de fungos e bactérias.",
+          "articles": []
+        }
+      ]
+    }
+  ]
+}
